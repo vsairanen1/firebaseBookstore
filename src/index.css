@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  color: #213547;
+  font-family: Calibri;
+}
+
+p {
+  text-align: center;
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
